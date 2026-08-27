@@ -7,7 +7,7 @@
 "S2","Completion rate","0.97","ratio","","ESTIMATE","Planning assumption pending AURA replay/pilot logs","Must not be presented as measured Eval evidence"
 "S2","Completed jobs","13968","jobs/month","","DERIVED","14400 * 0.97","Cost/Job denominator"
 "S2","Incomplete jobs","432","jobs/month","","DERIVED","14400 * (1 - 0.97)","Used for vendor exception-triage sampling"
-"S3","LLM model","gpt-4o-mini","model","","CODE_AND_SOURCE","P-033 src/config.py and OpenAI pricing page","Price checked 2026-08-27"
+"S3","LLM model","gpt-4o-mini","model","","CODE_AND_SOURCE","AURA-CODE-001 and OpenAI pricing page","Price checked 2026-08-27"
 "S3","Input price","0.15","USD/1M tokens","","PUBLISHED_PRICE","https://developers.openai.com/api/docs/models/gpt-4o-mini","Current public rate checked 2026-08-27"
 "S3","Cached input price","0.075","USD/1M tokens","","PUBLISHED_PRICE","https://developers.openai.com/api/docs/models/gpt-4o-mini","Validate cached_tokens from API logs"
 "S3","Output price","0.60","USD/1M tokens","","PUBLISHED_PRICE","https://developers.openai.com/api/docs/models/gpt-4o-mini","Current public rate checked 2026-08-27"

@@ -4,7 +4,8 @@
 
 Điểm dưới đây phản ánh **AURA hôm nay**, không phản ánh roadmap mong muốn.
 
-Evidence đã có trong `P-033.zip`:
+Evidence thiết kế/code đã có (`AURA-PROD-002`, `AURA-TECH-001`,
+`AURA-CODE-001` đến `AURA-CODE-003`):
 
 - Kiến trúc scheduled monitoring và agent workflow.
 - Phân tier Advisory/Directive cùng HITL và timeout downgrade.
@@ -165,7 +166,7 @@ dịch vụ, không phải theo số “thiệt hại tránh được”.
 ## 11. Checkpoint Phần 2
 
 - [x] Chấm theo trạng thái AURA hiện tại, không theo roadmap.
-- [x] Không dùng số Eval của VLearn AI Tutor làm Attribution cho AURA.
+- [x] Không dùng kết quả đánh giá của sản phẩm khác làm Attribution cho AURA.
 - [x] Giải thích được vì sao chưa bán Outcome.
 - [x] Phí nền mua các quyền lợi cụ thể; không thu hai lần cho cùng usage.
 - [x] Usage unit phản ánh phạm vi vận hành: tuyến giám sát-tháng.

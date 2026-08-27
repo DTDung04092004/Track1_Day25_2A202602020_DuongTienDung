@@ -31,7 +31,7 @@ Hóa đơn tháng = phí nền cho 1 khu đô thị-tháng
 
 ### Thứ tự ưu tiên nguồn
 
-1. `CODE`/`PRODUCT_SCOPE`: code và tài liệu P-033 quyết định model, scheduler,
+1. `CODE`/`PRODUCT_SCOPE`: code và tài liệu AURA quyết định model, scheduler,
    kênh và phạm vi MVP.
 2. `PUBLISHED_PRICE`: trang giá chính thức, có ngày kiểm tra 27/08/2026.
 3. `ESTIMATE`: giả định kế hoạch bắt buộc thay bằng log, hóa đơn hoặc phỏng vấn.

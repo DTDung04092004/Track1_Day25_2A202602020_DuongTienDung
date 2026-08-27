@@ -17,8 +17,8 @@
 | Nguồn | https://developers.openai.com/api/docs/models/gpt-4o-mini |
 | Ngày kiểm tra | 27/08/2026 |
 
-Code AURA đang đặt `gpt-4o-mini` làm model mặc định trong
-`P-033/src/config.py` và gọi cùng model trong `chat_agent.py`. Prompt caching
+Evidence `AURA-CODE-001` xác nhận AURA đặt `gpt-4o-mini` làm model mặc định và
+gọi cùng model trong chat workflow. Prompt caching
 được áp tự động cho prefix đủ điều kiện, nhưng model phải ghi lại
 `cached_tokens` thực tế; không được mặc định toàn bộ system prompt đều cache.
 
@@ -49,7 +49,7 @@ Quy tắc dùng trong model:
 
 ## 3. Render
 
-P-033 hướng dẫn deploy trên Render/Railway. Bài viết chính thức của Render ghi
+Phương án triển khai AURA chọn Render/Railway. Bài viết chính thức của Render ghi
 cost snapshot tháng 07/2026: always-on Starter web service cộng Basic 256 MB
 Postgres khoảng **$13/tháng**, trước bandwidth và storage tăng thêm.
 
@@ -76,7 +76,7 @@ trùng database. Supabase chỉ là phương án thay thế.
 
 ## 5. MQTT
 
-P-033 hiện mặc định `test.mosquitto.org`, không phù hợp để hứa SLA production.
+Evidence `AURA-CODE-002` ghi endpoint MQTT thử nghiệm, không phù hợp để hứa SLA production.
 Hai kịch bản được giữ riêng:
 
 | Kịch bản | Chi phí model | Ý nghĩa |

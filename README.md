@@ -30,10 +30,17 @@ hình thương mại có thể bảo vệ trước khách hàng, Procurement và
 
 ## Nguyên tắc evidence
 
-AURA trong `P-033.zip` là sản phẩm duy nhất được định giá trong bài này. Bộ
-Eval Day 21 thuộc VLearn AI Tutor và bộ Responsible AI Day 22 thuộc
-RecruitReview VN chỉ được dùng làm phương pháp tham khảo; số liệu của hai sản
-phẩm đó không được dùng làm bằng chứng cho AURA.
+AURA là sản phẩm duy nhất được định giá và đánh giá trong bài nộp. Mọi claim
+phải truy được về
+[`deliverables/evidence/aura_evidence_register.md`](deliverables/evidence/aura_evidence_register.md),
+một nguồn công khai có ngày kiểm tra hoặc một ô công thức trong workbook.
+
+- Chỉ số đã đo phải ghi dataset, mẫu số, ngày chạy và owner.
+- Code/thiết kế chỉ chứng minh cơ chế tồn tại, không chứng minh hiệu quả thực tế.
+- Benchmark bên ngoài chỉ dùng để đối chiếu, không được gọi là kết quả AURA.
+- Giả định phải gắn `ESTIMATE`/`TARGET`, có stress test và deadline thay thế.
+- Claim chưa đủ bằng chứng phải ghi `UNVERIFIED` hoặc `DRAFT`; không bịa số và
+  không để khoảng trống không có owner/deadline.
 
 ## Quyết định thương mại hiện tại
 

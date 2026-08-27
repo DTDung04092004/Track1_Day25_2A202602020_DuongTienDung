@@ -24,11 +24,14 @@
   hệ thống hạ cấp sau timeout. Vì vậy BQL vừa là người vận hành vừa là bên chịu
   trách nhiệm nghiệp vụ.
 
-Nguồn nội bộ:
+Evidence ID:
 
-- `P-033.zip/P-033/docs/aura/AURA_PRD.md`, §1–§4 và §7.
-- `P-033.zip/P-033/docs/aura/AURA_Technical_Design.md`, §2, §7 và §10.
-- `P-033.zip/P-033/docs/aura/AURA_MVP_Plan.md`, §1.
+- `AURA-PROD-001`: vai trò, problem statement và mục tiêu theo tuyến.
+- `AURA-TECH-001`: architecture, HITL, audit và vận hành.
+- `AURA-MVP-001`: phạm vi 5–8 tuyến, web và Telegram.
+
+Định nghĩa và giới hạn của từng ID nằm trong
+[`../evidence/aura_evidence_register.md`](../evidence/aura_evidence_register.md).
 
 ## 2. Hai phiên bản định vị
 
@@ -145,7 +148,7 @@ Khi có file Excel, điền vào `1_Cost_Job`:
 - [x] Chọn một budget line chính.
 - [x] Job có giá trị vận hành, đếm được và có điều kiện hoàn thành rõ ràng.
 - [x] Phân biệt attempted với completed job.
-- [x] Không dùng số Eval của VLearn AI Tutor cho AURA.
+- [x] Không dùng kết quả đánh giá của sản phẩm khác làm evidence cho AURA.
 - [ ] Xác nhận buyer và budget line qua phỏng vấn BQL thực tế.
 - [ ] Đo completion rate từ log/replay trước khi hoàn thành Cost/Job.
 
