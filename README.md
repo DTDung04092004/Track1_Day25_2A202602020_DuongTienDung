@@ -1,1 +1,36 @@
-# Track1_Day25_2A202602020_DuongTienDung
+# Track1 Day 25 — AI Pricing · GTM · Evidence
+
+**Học viên:** Dương Tiến Dũng
+
+**Mã học viên:** 2A202602020
+
+**Sản phẩm:** AURA — AI-powered Urban Weather Risk Awareness Agent
+
+Repository này chứa bài Lab đưa AURA từ một sản phẩm chạy được đến một mô
+hình thương mại có thể bảo vệ trước khách hàng, Procurement và nhà đầu tư.
+
+## Deliverables
+
+- `DuongTienDung_Day25_model.xlsx` — mô hình Cost/Job, Pricing, Value Metric,
+  Channel Fit và kế hoạch 90 ngày.
+- `DuongTienDung_Day25_onepager.pdf` — Monetization One-Pager.
+- `deliverables/workbook_inputs/` — decision notes và dữ liệu nguồn dùng để
+  điền workbook; mỗi quyết định phải truy ngược được về đây hoặc về evidence.
+
+## Trạng thái
+
+| Phần | Nội dung | Trạng thái |
+|---|---|---|
+| 1 | Ngân sách khách hàng và định nghĩa Job | Hoàn thành |
+| 2 | Value Metric và benchmark | Chưa làm |
+| 3 | Cost/Job, Pricing và breakeven | Chưa làm |
+| 4 | Channel Fit và Affordability Test | Chưa làm |
+| 5 | Pain Moment, 90-Day Plan và Evidence Pack | Chưa làm |
+| 6 | One-Pager và kiểm tra cuối | Chưa làm |
+
+## Nguyên tắc evidence
+
+AURA trong `P-033.zip` là sản phẩm duy nhất được định giá trong bài này. Bộ
+Eval Day 21 thuộc VLearn AI Tutor và bộ Responsible AI Day 22 thuộc
+RecruitReview VN chỉ được dùng làm phương pháp tham khảo; số liệu của hai sản
+phẩm đó không được dùng làm bằng chứng cho AURA.
