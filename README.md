@@ -22,7 +22,7 @@ hình thương mại có thể bảo vệ trước khách hàng, Procurement và
 | Phần | Nội dung | Trạng thái |
 |---|---|---|
 | 1 | Ngân sách khách hàng và định nghĩa Job | Hoàn thành |
-| 2 | Value Metric và benchmark | Chưa làm |
+| 2 | Value Metric và benchmark | Hoàn thành |
 | 3 | Cost/Job, Pricing và breakeven | Chưa làm |
 | 4 | Channel Fit và Affordability Test | Chưa làm |
 | 5 | Pain Moment, 90-Day Plan và Evidence Pack | Chưa làm |
@@ -34,3 +34,13 @@ AURA trong `P-033.zip` là sản phẩm duy nhất được định giá trong b
 Eval Day 21 thuộc VLearn AI Tutor và bộ Responsible AI Day 22 thuộc
 RecruitReview VN chỉ được dùng làm phương pháp tham khảo; số liệu của hai sản
 phẩm đó không được dùng làm bằng chứng cho AURA.
+
+## Quyết định thương mại hiện tại
+
+- **Budget line:** Vận hành và an toàn cư dân.
+- **Job:** Một ca giám sát rủi ro cho một tuyến trong chu kỳ 15 phút được xử
+  lý hoàn tất.
+- **Value Metric:** Hybrid — phí nền theo khu đô thị-tháng cộng phí theo tuyến
+  giám sát-tháng vượt mức bao gồm.
+- **Outcome pricing:** Chưa được phép dùng cho đến khi Attribution được chứng
+  minh bằng Eval và Pilot Report của chính AURA.
