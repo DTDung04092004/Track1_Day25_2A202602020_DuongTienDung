@@ -64,7 +64,12 @@ jobs. Nếu chia nhầm cho attempted jobs, Cost/Job sẽ bị ghi thấp hơn k
 
 ## 3. Token math audit
 
-AURA dùng `gpt-4o-mini` cho chatbot cư dân. Base path chấm rủi ro và tạo cảnh
+P-033 có settings mặc định `gpt-4o-mini`, nhưng `chat_agent` hỗ trợ nhiều
+provider và chọn provider khả dụng theo thứ tự cấu hình. Vì Lab cần một price
+scenario có nguồn công khai và audit được, base case Day25 dùng **giá
+`gpt-4o-mini` như commercial pricing assumption cho chatbot cư dân**, không gọi
+đó là runtime billing đã đo. Trước paid pilot phải khóa production provider và
+thay giả định này bằng billing/usage log thật. Base path chấm rủi ro và tạo cảnh
 báo dùng logic xác định, vì vậy không áp LLM cost cho toàn bộ 14.400 chu kỳ.
 
 ### Giả định usage

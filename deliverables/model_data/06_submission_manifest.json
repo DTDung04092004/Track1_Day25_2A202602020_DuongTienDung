@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-08-27T00:00:00+07:00",
+  "builder": "scripts/build_submission.py",
+  "files": {
+    "DuongTienDung_Day25_model.xlsx": {
+      "sha256": "1586fd761e7a61deb488468487b06ed93e29988f4b18ccbe1e2fd27a436fb050",
+      "bytes": 27658
+    },
+    "DuongTienDung_Day25_onepager.pdf": {
+      "sha256": "56beb2385465527d3009ca4b9c3eed035b11b531dcc30b9a4c3b5faa497c3a44",
+      "bytes": 38089
+    }
+  },
+  "workbook_validation": {
+    "sheets": [
+      "0_README",
+      "1_Cost_Job",
+      "2_Pricing",
+      "3_Value_Metric",
+      "4_Channel_Fit",
+      "5_90Day_Plan",
+      "6_Benchmarks"
+    ],
+    "formula_checks": {
+      "cost_formula": true,
+      "gm_formula": true,
+      "breakeven_formula": true,
+      "channel_decision": true,
+      "pain_moment": true,
+      "evidence_rows": true
+    }
+  },
+  "manual_arithmetic_expectations": {
+    "direct_cogs_usd": 93.954632,
+    "direct_cost_per_completed_job_usd": 0.00672641981672394,
+    "price_floor_usd_per_site_month": 281.863896,
+    "proposed_price_usd_per_site_month": 350.0,
+    "direct_gross_margin": 0.731558194285714,
+    "breakeven_completion": 0.8634135,
+    "cac_budget_usd": 4608.816624,
+    "rep_cac_usd": 32000.0,
+    "rep_cac_gap": 6.94321397674251,
+    "target_founder_cac_usd": 800.0
+  }
+}

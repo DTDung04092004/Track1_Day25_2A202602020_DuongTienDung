@@ -17,10 +17,14 @@
 | Nguồn | https://developers.openai.com/api/docs/models/gpt-4o-mini |
 | Ngày kiểm tra | 27/08/2026 |
 
-Evidence `AURA-CODE-001` xác nhận AURA đặt `gpt-4o-mini` làm model mặc định và
-gọi cùng model trong chat workflow. Prompt caching
-được áp tự động cho prefix đủ điều kiện, nhưng model phải ghi lại
-`cached_tokens` thực tế; không được mặc định toàn bộ system prompt đều cache.
+Evidence `AURA-CODE-001` xác nhận settings có default `gpt-4o-mini`, nhưng
+`chat_agent` hỗ trợ nhiều provider và chọn provider khả dụng theo thứ tự cấu
+hình. Vì vậy bảng giá GPT-4o mini trong Day25 được dùng như **commercial
+pricing scenario có nguồn công khai**, không phải claim rằng runtime hiện tại
+đã phát sinh OpenAI billing. Trước paid pilot phải khóa production provider và
+thay token/call/retry estimate bằng usage/billing log thật. Prompt caching chỉ
+được ghi nhận khi API log thực tế có `cached_tokens`; không mặc định toàn bộ
+system prompt đều cache.
 
 ## 2. Open-Meteo
 

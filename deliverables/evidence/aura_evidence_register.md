@@ -39,7 +39,7 @@ Quy tắc bắt buộc:
 | `AURA-PROD-002` | AURA PRD, alert workflow | Advisory tự phát; Directive cần BQL phê duyệt hoặc hạ cấp an toàn sau timeout | `PRODUCT_DECISION` | Cần trace pilot để chứng minh reliability |
 | `AURA-TECH-001` | AURA Technical Design, architecture và operations | Scheduled monitoring; Open-Meteo/MQTT; audit/correlation; approval state | `PRODUCT_DECISION` | Thiết kế không thay thế production evidence |
 | `AURA-MVP-001` | AURA MVP Plan, scope | Pilot 5–8 tuyến; giao diện web và Telegram | `PRODUCT_DECISION` | Không bao gồm voice, SMS hoặc enterprise HA |
-| `AURA-CODE-001` | AURA runtime configuration | Model mặc định `gpt-4o-mini` | `VERIFIED_CODE` | Giá và token usage vẫn phải kiểm riêng |
+| `AURA-CODE-001` | AURA runtime/provider configuration | Settings có default `gpt-4o-mini`, nhưng chat workflow hỗ trợ nhiều provider và ưu tiên provider khả dụng theo thứ tự cấu hình | `VERIFIED_CODE` | Không được suy ra billing runtime chỉ từ default setting; Cost model phải ghi provider pricing scenario và thay bằng billing log khi pilot |
 | `AURA-CODE-002` | AURA application settings | Scheduler 900 giây; endpoint weather và MQTT được cấu hình | `VERIFIED_CODE` | Endpoint test không đủ để hứa SLA thương mại |
 | `AURA-CODE-003` | AURA communications workflow | Có retry/fallback; base alert path có thể dùng deterministic output | `VERIFIED_CODE` | Retry rate thực tế chưa đo |
 | `AURA-EVAL-001` | AURA eval status review | Chưa có commercial eval/pilot report đủ để chứng minh outcome | `PLANNED_EVIDENCE` | Completion 97% hiện chỉ là model estimate |
