@@ -23,7 +23,7 @@ hình thương mại có thể bảo vệ trước khách hàng, Procurement và
 |---|---|---|
 | 1 | Ngân sách khách hàng và định nghĩa Job | Hoàn thành |
 | 2 | Value Metric và benchmark | Hoàn thành |
-| 3 | Cost/Job, Pricing và breakeven | Chưa làm |
+| 3 | Cost/Job, Pricing và breakeven | Hoàn thành |
 | 4 | Channel Fit và Affordability Test | Chưa làm |
 | 5 | Pain Moment, 90-Day Plan và Evidence Pack | Chưa làm |
 | 6 | One-Pager và kiểm tra cuối | Chưa làm |
@@ -44,3 +44,10 @@ phẩm đó không được dùng làm bằng chứng cho AURA.
   giám sát-tháng vượt mức bao gồm.
 - **Outcome pricing:** Chưa được phép dùng cho đến khi Attribution được chứng
   minh bằng Eval và Pilot Report của chính AURA.
+- **Direct Cost/Job:** $0,00673 trên completed job, dùng completion 97% có
+  nhãn `ESTIMATE`; chưa phải kết quả Eval.
+- **Controlled-pilot price:** $350/site/tháng cho tối đa 5 tuyến; Direct GM
+  73,2%, breakeven completion 86,3%.
+- **Production pricing gate:** phải đo completion của AURA, xác minh giá
+  Open-Meteo tại checkout và reprice nếu chuyển sang managed MQTT/enterprise
+  SLA.
