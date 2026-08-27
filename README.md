@@ -24,7 +24,7 @@ hình thương mại có thể bảo vệ trước khách hàng, Procurement và
 | 1 | Ngân sách khách hàng và định nghĩa Job | Hoàn thành |
 | 2 | Value Metric và benchmark | Hoàn thành |
 | 3 | Cost/Job, Pricing và breakeven | Hoàn thành |
-| 4 | Channel Fit và Affordability Test | Chưa làm |
+| 4 | Channel Fit và Affordability Test | Hoàn thành |
 | 5 | Pain Moment, 90-Day Plan và Evidence Pack | Chưa làm |
 | 6 | One-Pager và kiểm tra cuối | Chưa làm |
 
@@ -51,3 +51,7 @@ phẩm đó không được dùng làm bằng chứng cho AURA.
 - **Production pricing gate:** phải đo completion của AURA, xác minh giá
   Open-Meteo tại checkout và reprice nếu chuyển sang managed MQTT/enterprise
   SLA.
+- **90-day channel:** Sales-Led dưới dạng founder-led paid pilot; không tuyển
+  AE và không chạy PLG/Partner-Led song song.
+- **Channel economics:** CAC budget $4.608,82; rep-driven CAC benchmark
+  $32.000, lệch 6,94×; founder-led target CAC ≤$800/customer.

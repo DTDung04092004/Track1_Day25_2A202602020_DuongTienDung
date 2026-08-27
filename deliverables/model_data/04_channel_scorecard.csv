@@ -1,0 +1,8 @@
+"criterion","weight","PLG_score","Sales_Led_score","Partner_Led_score","evidence_note"
+"Buyer access available today","1","1","3","1","No current partner relationship; founder can build a named direct-account list but access is not yet proven"
+"Fit with multi-stakeholder and safety-sensitive purchase","1","1","5","4","AURA needs BQL discovery, IT/procurement review and controlled pilot"
+"90-day affordability for this exact motion","1","5","4","4","PLG has low theoretical CAC but is not ready; founder-led sales is capped at 800 USD CAC; partner economics unverified"
+"Speed to obtain decision-quality evidence","1","2","5","2","Direct discovery and paid pilots expose objections fastest"
+"Product readiness for the motion","1","1","4","2","AURA requires site configuration and assisted onboarding; no self-serve or partner package exists"
+"Control of customer relationship and pilot evidence","1","2","5","2","Founder-led sales preserves direct access to logs, objections and procurement requirements"
+"TOTAL","","12","26","15","Select exactly one channel: Sales-Led - founder-led paid pilot"
