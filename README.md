@@ -25,7 +25,7 @@ hình thương mại có thể bảo vệ trước khách hàng, Procurement và
 | 2 | Value Metric và benchmark | Hoàn thành |
 | 3 | Cost/Job, Pricing và breakeven | Hoàn thành |
 | 4 | Channel Fit và Affordability Test | Hoàn thành |
-| 5 | Pain Moment, 90-Day Plan và Evidence Pack | Chưa làm |
+| 5 | Pain Moment, 90-Day Plan và Evidence Pack | Hoàn thành |
 | 6 | One-Pager và kiểm tra cuối | Chưa làm |
 
 ## Nguyên tắc evidence
@@ -62,3 +62,9 @@ một nguồn công khai có ngày kiểm tra hoặc một ô công thức trong
   AE và không chạy PLG/Partner-Led song song.
 - **Channel economics:** CAC budget $4.608,82; rep-driven CAC benchmark
   $32.000, lệch 6,94×; founder-led target CAC ≤$800/customer.
+- **Pain Moment hypothesis:** 06:00 trước cao điểm sáng, BQL đối chiếu rủi ro
+  tuyến trong Telegram vận hành và approval queue; phải xác nhận qua ≥4/5
+  interviews.
+- **Evidence Pack:** Eval Results deadline 26/09/2026; Risk Checklist
+  11/10/2026; Pilot Report 25/11/2026 — chưa có asset nào được gọi là kết quả
+  đo nếu chưa hoàn thành measurement gate.
